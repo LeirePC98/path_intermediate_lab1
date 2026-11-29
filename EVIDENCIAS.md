@@ -1,27 +1,25 @@
-# Evidencias de mi práctica
+### Entorno y comprobaciones realizadas
 
-## Identificación
+**Alumno:** Leire Pérez Caballero  
+**Fecha:** 29/11/2026  
+**Versión de Python:** 3.12.10  
+**Entorno:** Windows, Visual Studio Code y entorno virtual `.venv`.
 
-Nombre/equipo: pendiente. Fecha y Python usado: pendiente.
-
-## Comprobaciones reales
-
-| Comando o escenario | Resultado obtenido | Archivo o prueba que lo demuestra |
+| Comprobación | Resultado real | Evidencia |
 |---|---|---|
-| Completar tras ejecutar | Pendiente | Pendiente |
+| Instalación de dependencias | Instalación completada correctamente | `requirements.txt` y salida de pip |
+| Suite completa de pruebas | 23 passed in 0.15s | `python -m pytest -q` |
+| Pruebas originales | 12 casos superados dentro de la suite | `tests/test_lab.py` |
+| Pruebas adicionales | 11 casos superados dentro de la suite | `tests/test_additional_cases.py` |
+| Ejecución del CLI | Procesadas 3 incidencias sintéticas | `frc_incidents.cli` |
+| Generación de JSON | Archivo generado con 3 predicciones | `output/predictions.json` |
 
-## Casos positivos y negativos
+### Resultados de clasificación
 
-Entrada → resultado observado → explicación. Completar con los casos de la guía. En los workflows incluir aprobación y rechazo; en RAG incluir abstención.
+| ID | Categoría | Confianza | Prioridad |
+|---|---|---|---|
+| FRC-101 | card_fraud | 0.9792 | LOW |
+| FRC-102 | transfer_risk | 0.9538 | HIGH |
+| FRC-103 | kyc_review | 0.9748 | LOW |
 
-## Decisiones y limitaciones
-
-Decisión 1 y motivo: pendiente. Decisión 2 y motivo: pendiente. Limitación: pendiente.
-
-## Ayuda consultada y comprensión
-
-Indicar pistas/documentación/personas y cómo se verificó el resultado. Explicar con palabras propias el recorrido de una entrada.
-
-## Autoevaluación
-
-Una fila por subcriterio de RUBRICA.md: puntos solicitados y evidencia localizable. No confundir el resultado esperado con un resultado ejecutado.
+Las tres predicciones incluyen identificador, categoría, confianza, prioridad y explicación. Los resultados se han obtenido utilizando exclusivamente datos sintéticos.
